@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurum Café — Where Great Food Meets Beautiful Moments</title>
+  <meta name="description" content="Experience handcrafted beverages, gourmet dishes, artisanal desserts, and unforgettable café ambience at Aurum Café." />
+  <meta name="keywords" content="luxury cafe, gourmet coffee, premium dining, artisan cafe, brunch, desserts" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">Aurum</div>
+      <div class="preloader-line"></div>
+      <div class="preloader-text">Crafting your experience...</div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-text">Aurum</span>
+        <span class="logo-sub">Café &amp; Bistro</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#ambience">Ambience</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#reservation" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="particles-container" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i>
+        <span>Awarded Best Café 2024</span>
+      </div>
+      <h1 class="hero-heading">
+        <span class="line-1">Where Great Food</span>
+        <span class="line-2">Meets <em>Beautiful</em></span>
+        <span class="line-3">Moments</span>
+      </h1>
+      <p class="hero-subheading">Experience handcrafted beverages, gourmet dishes, artisanal desserts, and unforgettable café ambience.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">
+          <span>Explore Menu</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#reservation" class="btn btn-outline">
+          <span>Reserve a Table</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-value">4.9<i class="fas fa-star"></i></div>
+          <div class="stat-label">Google Rating</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">12K+</div>
+          <div class="stat-label">Happy Guests</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-value">150+</div>
+          <div class="stat-label">Menu Items</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-food-showcase">
+      <div class="showcase-card card-1">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300&h=300&fit=crop" alt="Signature Coffee" loading="lazy" />
+        <div class="showcase-card-info">
+          <span>Signature Latte</span>
+          <strong>₹320</strong>
+        </div>
+      </div>
+      <div class="showcase-card card-2">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=300&h=300&fit=crop" alt="Gourmet Pasta" loading="lazy" />
+        <div class="showcase-card-info">
+          <span>Truffle Pasta</span>
+          <strong>₹580</strong>
+        </div>
+      </div>
+      <div class="showcase-card card-3">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=300&fit=crop" alt="Lava Cake" loading="lazy" />
+        <div class="showcase-card-info">
+          <span>Lava Cake</span>
+          <strong>₹380</strong>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Handcrafted Beverages</span><span class="marquee-dot">✦</span>
+      <span>Gourmet Cuisine</span><span class="marquee-dot">✦</span>
+      <span>Artisanal Desserts</span><span class="marquee-dot">✦</span>
+      <span>Premium Coffee</span><span class="marquee-dot">✦</span>
+      <span>Fresh Ingredients</span><span class="marquee-dot">✦</span>
+      <span>Expert Chefs</span><span class="marquee-dot">✦</span>
+      <span>Luxury Ambience</span><span class="marquee-dot">✦</span>
+      <span>Handcrafted Beverages</span><span class="marquee-dot">✦</span>
+      <span>Gourmet Cuisine</span><span class="marquee-dot">✦</span>
+      <span>Artisanal Desserts</span><span class="marquee-dot">✦</span>
+      <span>Premium Coffee</span><span class="marquee-dot">✦</span>
+      <span>Fresh Ingredients</span><span class="marquee-dot">✦</span>
+      <span>Expert Chefs</span><span class="marquee-dot">✦</span>
+      <span>Luxury Ambience</span><span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal-left">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=700&fit=crop" alt="Café Interior" loading="lazy" />
+          </div>
+          <div class="about-img-accent reveal-up">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=350&h=350&fit=crop" alt="Coffee art" loading="lazy" />
+            <div class="about-img-badge">
+              <span class="badge-year">Est.</span>
+              <span class="badge-num">2018</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Crafted With Passion, <em>Served With Elegance</em></h2>
+          <p class="about-text">Born from a deep love for extraordinary flavours and beautiful spaces, Aurum Café was founded on a single belief — that every meal deserves to be a moment. We source only the finest ingredients, work with artisan roasters, and collaborate with classically trained chefs to ensure every plate and cup tells a story.</p>
+          <p class="about-text">From the first sip of our signature latte to the last bite of a warm chocolate lava cake, we craft every experience with intention, warmth, and an unwavering commitment to quality.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+              <div>
+                <strong>Farm-to-Table</strong>
+                <span>Locally sourced, seasonal produce</span>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon"><i class="fas fa-coffee"></i></div>
+              <div>
+                <strong>Single-Origin Beans</strong>
+                <span>Curated from premium estates</span>
+              </div>
+            </div>
+          </div>
+          <a href="#menu" class="btn btn-primary mt-4">View Our Menu <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section id="menu" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Curated for You</div>
+        <h2 class="section-title">Our Signature <em>Menu</em></h2>
+        <p class="section-subtitle">Every item on our menu is a masterpiece — crafted with intention, plated with artistry.</p>
+      </div>
+      <div class="menu-tabs reveal-up">
+        <button class="menu-tab active" data-category="coffee">Coffee &amp; Beverages</button>
+        <button class="menu-tab" data-category="pasta">Gourmet Pasta</button>
+        <button class="menu-tab" data-category="noodles">Asian Noodles</button>
+        <button class="menu-tab" data-category="burgers">Gourmet Burgers</button>
+        <button class="menu-tab" data-category="pizza">Pizza Collection</button>
+        <button class="menu-tab" data-category="desserts">Desserts</button>
+        <button class="menu-tab" data-category="breakfast">Breakfast &amp; Brunch</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED SPECIALS ===== -->
+  <section id="specials" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Chef's Selection</div>
+        <h2 class="section-title">Featured <em>Specials</em></h2>
+        <p class="section-subtitle">Seasonal creations, perfected over time.</p>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card special-large reveal-left">
+          <div class="special-img">
+            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=700&h=500&fit=crop" alt="Chef's Special Pasta" loading="lazy" />
+          </div>
+          <div class="special-overlay">
+            <div class="special-badge">Chef's Special</div>
+            <h3>Truffle Mushroom Linguine</h3>
+            <p>Hand-rolled pasta tossed in black truffle cream, wild mushrooms, and shaved Parmigiano Reggiano.</p>
+            <div class="special-footer">
+              <span class="special-price">₹680</span>
+              <a href="#reservation" class="btn btn-sm">Order Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="specials-right">
+          <div class="special-card reveal-up" style="--delay:0.1s">
+            <div class="special-img">
+              <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=500&h=350&fit=crop" alt="Signature Noodle Bowl" loading="lazy" />
+            </div>
+            <div class="special-overlay">
+              <div class="special-badge">Fan Favourite</div>
+              <h3>Signature Noodle Bowl</h3>
+              <p>Wok-tossed noodles, umami broth, crispy shallots.</p>
+              <div class="special-footer">
+                <span class="special-price">₹480</span>
+                <a href="#reservation" class="btn btn-sm">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="special-card reveal-up" style="--delay:0.2s">
+            <div class="special-img">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=350&fit=crop" alt="House Special Coffee" loading="lazy" />
+            </div>
+            <div class="special-overlay">
+              <div class="special-badge">Must Try</div>
+              <h3>Aurum House Coffee</h3>
+              <p>Our signature blend — velvety, warm, unforgettable.</p>
+              <div class="special-footer">
+                <span class="special-price">₹380</span>
+                <a href="#reservation" class="btn btn-sm">Order Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="special-card reveal-up" style="--delay:0.3s">
+            <div class="special-img">
+              <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=500&h=350&fit=crop" alt="Seasonal Dessert" loading="lazy" />
+            </div>
+            <div class="special-overlay">
+              <div class="special-badge">Seasonal</div>
+              <h3>Mango Basque Cheesecake</h3>
+              <p>Burnt basque top, silky mango compote, gold leaf finish.</p>
+              <div class="special-footer">
+                <span class="special-price">₹420</span>
+                <a href="#reservation" class="btn btn-sm">Order Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMBIENCE GALLERY ===== -->
+  <section id="ambience" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">A Space Like No Other</div>
+        <h2 class="section-title">Our <em>Ambience</em></h2>
+        <p class="section-subtitle">Step into a world where every corner is designed to inspire.</p>
+      </div>
+      <div class="gallery-masonry reveal-up">
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=500&h=700&fit=crop" alt="Indoor seating" loading="lazy" />
+          <div class="gallery-overlay"><span>Indoor Seating</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=500&h=350&fit=crop" alt="Coffee counter" loading="lazy" />
+          <div class="gallery-overlay"><span>Coffee Counter</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=500&h=350&fit=crop" alt="Dessert display" loading="lazy" />
+          <div class="gallery-overlay"><span>Dessert Display</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=700&h=400&fit=crop" alt="Outdoor seating" loading="lazy" />
+          <div class="gallery-overlay"><span>Outdoor Terrace</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=700&fit=crop" alt="Lounge area" loading="lazy" />
+          <div class="gallery-overlay"><span>Lounge Area</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1581349485608-9469926a8e5e?w=500&h=350&fit=crop" alt="Live kitchen" loading="lazy" />
+          <div class="gallery-overlay"><span>Live Kitchen</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why-us" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">The Aurum Difference</div>
+        <h2 class="section-title">Why Guests <em>Love</em> Us</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up" style="--delay:0s">
+          <div class="why-icon"><i class="fas fa-seedling"></i></div>
+          <h3>Fresh Ingredients</h3>
+          <p>Daily sourced, locally grown produce for maximum flavour and nutrition.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.1s">
+          <div class="why-icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Expert Chefs</h3>
+          <p>Classically trained culinary artists with a passion for perfection.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.2s">
+          <div class="why-icon"><i class="fas fa-coffee"></i></div>
+          <h3>Premium Beans</h3>
+          <p>Single-origin, specialty-grade beans roasted in small batches.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.3s">
+          <div class="why-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Fast Service</h3>
+          <p>Seamless dining with attentive, warm, and efficient service.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.4s">
+          <div class="why-icon"><i class="fas fa-wifi"></i></div>
+          <h3>Free WiFi</h3>
+          <p>High-speed complimentary WiFi throughout the entire café.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.5s">
+          <div class="why-icon"><i class="fas fa-couch"></i></div>
+          <h3>Beautiful Ambience</h3>
+          <p>Designer interiors crafted to inspire relaxation and connection.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.6s">
+          <div class="why-icon"><i class="fas fa-utensils"></i></div>
+          <h3>Gourmet Menu</h3>
+          <p>150+ curated items spanning all-day dining, coffee, and desserts.</p>
+        </div>
+        <div class="why-card reveal-up" style="--delay:0.7s">
+          <div class="why-icon"><i class="fas fa-camera"></i></div>
+          <h3>Instagram-Worthy</h3>
+          <p>Every corner, plate, and cup designed to be share-worthy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Guest Experiences</div>
+        <h2 class="section-title">What Our Guests <em>Say</em></h2>
+      </div>
+      <div class="testimonials-wrapper reveal-up">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- JS populated -->
+        </div>
+      </div>
+      <div class="testimonials-dots" id="testimonialsDots"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION SECTION ===== -->
+  <section id="reservation" class="section">
+    <div class="container">
+      <div class="reservation-inner">
+        <div class="reservation-left reveal-left">
+          <div class="section-label">Book Your Table</div>
+          <h2 class="section-title">Reserve Your <em>Experience</em></h2>
+          <p>Secure your table for an unforgettable dining experience. We recommend booking at least 24 hours in advance for weekend slots.</p>
+          <div class="reservation-info">
+            <div class="res-info-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Mon–Fri: 8:00 AM – 11:00 PM</span>
+                <span>Sat–Sun: 9:00 AM – 12:00 AM</span>
+              </div>
+            </div>
+            <div class="res-info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Reservations</strong>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
+            <div class="res-info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Location</strong>
+                <span>12 Elgin Road, Ballygunge, Kolkata 700020</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reservation-form-wrap reveal-right">
+          <form class="reservation-form" id="reservationForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Your last name" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 00000 00000" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resdate">Preferred Date</label>
+                <input type="date" id="resdate" required />
+              </div>
+              <div class="form-group">
+                <label for="restime">Preferred Time</label>
+                <select id="restime" required>
+                  <option value="">Select time</option>
+                  <option>08:00 AM</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>01:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>05:00 PM</option>
+                  <option>06:00 PM</option>
+                  <option>07:00 PM</option>
+                  <option>08:00 PM</option>
+                  <option>09:00 PM</option>
+                  <option>10:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" required>
+                  <option value="">Select guests</option>
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6 Guests</option>
+                  <option>7–10 Guests</option>
+                  <option>10+ Guests (Private Dining)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="occasion">Special Occasion</label>
+                <select id="occasion">
+                  <option value="">None</option>
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Date Night</option>
+                  <option>Business Lunch</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="notes">Special Requests</label>
+              <textarea id="notes" rows="3" placeholder="Dietary requirements, seating preferences..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Confirm Reservation</span>
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <i class="fas fa-check-circle"></i>
+            <h3>Reservation Confirmed!</h3>
+            <p>We've received your booking request. Our team will send you a confirmation email shortly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTAGRAM GALLERY ===== -->
+  <section id="instagram" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Follow the Experience</div>
+        <h2 class="section-title">As Seen on <em>Instagram</em></h2>
+        <p class="section-subtitle"><a href="#" class="insta-handle">@aurum.cafe</a> — Tag us and get featured</p>
+      </div>
+      <div class="instagram-grid reveal-up">
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=400&fit=crop" alt="Coffee art" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&h=400&fit=crop" alt="Pasta dish" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=400&fit=crop" alt="Dessert" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400&h=400&fit=crop" alt="Burger" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=400&fit=crop" alt="Café ambience" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?w=400&h=400&fit=crop" alt="Brunch spread" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=400&fit=crop" alt="Iced coffee" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=400&fit=crop" alt="Pizza" loading="lazy" />
+          <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">Aurum <span>Café &amp; Bistro</span></div>
+            <p>A premium café experience crafted with passion, served with elegance. Join us for a moment that lasts a lifetime.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#menu">Our Menu</a></li>
+              <li><a href="#specials">Chef's Specials</a></li>
+              <li><a href="#ambience">Ambience</a></li>
+              <li><a href="#reservation">Reservations</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Opening Hours</h4>
+            <ul class="hours-list">
+              <li><span>Monday – Friday</span><span>8:00 AM – 11:00 PM</span></li>
+              <li><span>Saturday</span><span>9:00 AM – 12:00 AM</span></li>
+              <li><span>Sunday</span><span>9:00 AM – 11:00 PM</span></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Get exclusive offers, seasonal menus and café updates.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+            <div class="footer-contact">
+              <p><i class="fas fa-map-marker-alt"></i> 12 Elgin Road, Kolkata 700020</p>
+              <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+              <p><i class="fas fa-envelope"></i> hello@aurumcafe.in</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 Aurum Café &amp; Bistro. All rights reserved. Crafted with ❤ in Kolkata.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
